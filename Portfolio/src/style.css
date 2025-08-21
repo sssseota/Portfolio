@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #fdfdfd;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #eee;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.navbar a:hover {
+  color: #0077cc;
+}
+
+main { padding: 2rem; }
+
+h1, h2 {
+  color: #222;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.card {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  background: #eee;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.hero-img {
+  width: 200px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.contact-img {
+  max-width: 100%;
+  margin: 1rem 0;
+  border-radius: 8px;
+}
